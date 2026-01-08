@@ -6,7 +6,7 @@
 int birdY = 10;
 int pipeX = 40;
 int gapY = 8;
-int score = 0;
+int score = 10;
 
 void setColor(int color) {
     SetConsoleTextAttribute(GetStdHandle(STD_OUTPUT_HANDLE), color);
